@@ -1,0 +1,5 @@
+/git-prune
+/dist/
+*.test
+/coverage.out
+/coverage.html
